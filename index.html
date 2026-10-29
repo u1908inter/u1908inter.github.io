@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>ピコーン・クエスト シリーズ</title>
+<meta name="description" content="戦いの中で 技を ひらめく ドット絵RPG「ピコーン・クエスト」シリーズ。ブラウザで 無料・ダウンロード不要。作者：u1908inter">
+<meta name="author" content="u1908inter">
+<meta name="theme-color" content="#f4ecd9">
+<link rel="icon" href="assets/icon2.png">
+<link rel="apple-touch-icon" href="assets/icon2.png">
+<link rel="canonical" href="https://u1908inter.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="ピコーン・クエスト シリーズ">
+<meta property="og:title" content="ピコーン・クエスト シリーズ">
+<meta property="og:description" content="戦いの中で 技を ひらめく ドット絵RPG。ブラウザで 無料・ダウンロード不要。">
+<meta property="og:url" content="https://u1908inter.github.io/">
+<meta property="og:image" content="https://u1908inter.github.io/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<script data-goatcounter="https://u1908inter.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=DotGothic16&family=M+PLUS+1p:wght@400;700&display=swap">
+<style>
+/* Layout: 2作の「カートリッジ」を 並べる。1は 作品どおりの 夜色、2は 紙色。どちらも ゲーム画面を 大きく 見せる */
+:root{
+  --paper:#f4ecd9; --paper2:#eadfc4; --ink:#3a2c22; --ink2:#6b5a4a; --line:#cdbd9c;
+  --frame:#3a2c22; --gold:#e3a83a; --bulb:#ffe14a; --blue:#2f5fb3;
+  --night:#1c1a26; --night2:#2a2638; --onNight:#f1ecff; --onNight2:#b8b0d0; --violet:#9a7cf0;
+  --f-dot:'DotGothic16','MS Gothic',ui-monospace,monospace;
+  --f-body:'M PLUS 1p','Hiragino Kaku Gothic ProN','Yu Gothic',Meiryo,sans-serif;
+  color-scheme:light;
+}
+@media (prefers-color-scheme: dark){ :root{ --paper:#1f1915; --paper2:#2a221c; --ink:#f1e6cf; --ink2:#bba98f; --line:#4a3d32; --frame:#0f0b09; --blue:#6b9bf0; color-scheme:dark } }
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--f-body);font-size:16px;line-height:1.75;
+  padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1040px;margin:0 auto}
+h1,h2,h3,.dot{font-family:var(--f-dot);font-weight:400;text-wrap:balance}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px}
+img{max-width:100%}
+
+header{padding-block:44px 26px;text-align:center;display:flex;flex-direction:column;align-items:center;gap:10px}
+.bulb{width:46px;height:46px;border-radius:50%;background:var(--blue);display:grid;place-items:center;border:4px solid var(--frame)}
+.bulb i{width:16px;height:19px;background:var(--bulb);border-radius:8px 8px 4px 4px;animation:glow 2.6s infinite}
+@keyframes glow{0%,70%,100%{box-shadow:0 0 0 0 rgba(255,225,74,0)}80%{box-shadow:0 0 0 10px rgba(255,225,74,.5)}}
+h1{font-size:clamp(34px,6vw,56px);line-height:1.1;margin:0}
+.lead{margin:0;color:var(--ink2);font-size:17px}
+
+.games{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:26px;padding-block:10px 40px}
+.game{border:5px solid var(--frame);border-radius:20px;overflow:hidden;display:flex;flex-direction:column;box-shadow:0 8px 0 rgba(0,0,0,.18)}
+.game .shot{position:relative;aspect-ratio:16/9;background:#000}
+.game .shot img{display:block;width:100%;height:100%;object-fit:cover;image-rendering:pixelated}
+.badge{position:absolute;left:12px;top:12px;font-family:var(--f-dot);font-size:14px;padding:2px 12px;border-radius:999px;border:2px solid var(--frame);background:var(--bulb);color:#2b1d14}
+.body{padding:20px 22px 22px;display:flex;flex-direction:column;gap:12px;flex:1}
+.game h2{font-size:30px;margin:0;line-height:1.15}
+.game h2 small{display:block;font-size:14px;letter-spacing:.14em;opacity:.7;margin-top:4px}
+.catch{font-family:var(--f-dot);font-size:19px;margin:0}
+.game p{margin:0}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin:0;padding:0;list-style:none}
+.tags li{font-size:13px;padding:1px 10px;border-radius:999px;border:1.5px solid currentColor;opacity:.9}
+.acts{display:flex;flex-wrap:wrap;gap:10px;margin-top:auto;padding-top:6px}
+.btn{font-family:var(--f-dot);font-size:19px;display:inline-flex;align-items:center;gap:8px;text-decoration:none;padding:9px 20px;border-radius:12px;border:3px solid var(--frame);box-shadow:0 4px 0 var(--frame);transition:transform .08s, box-shadow .08s}
+.btn:hover{transform:translateY(2px);box-shadow:0 2px 0 var(--frame)}
+.btn.main{background:var(--gold);color:#2b1d14}
+.btn.sub{font-size:15px;padding:7px 14px}
+
+/* 1作目: 夜色 */
+.g1{background:var(--night);color:var(--onNight)}
+.g1 .catch{color:var(--bulb)}
+.g1 p{color:var(--onNight2)}
+.g1 .btn.sub{background:var(--night2);color:var(--onNight)}
+/* 2作目: 紙色 */
+.g2{background:#fbf5e6;color:#3a2c22}
+.g2 .catch{color:#2f5fb3}
+.g2 p{color:#6b5a4a}
+.g2 .btn.sub{background:#fffaf0;color:#3a2c22}
+
+.pick{border-top:2px dashed var(--line);padding-block:30px 10px}
+.pick h3{font-size:24px;margin:0 0 10px}
+.pick ul{margin:0;padding-left:1.2em;max-width:44em}
+.pick li{margin:4px 0}
+footer{border-top:2px dashed var(--line);margin-top:30px;padding-block:20px 40px;font-size:13px;color:var(--ink2);display:flex;flex-wrap:wrap;gap:6px 22px;justify-content:space-between}
+
+@media (max-width:760px){ .games{grid-template-columns:minmax(0,1fr)} header{padding-block:30px 18px} }
+@media (prefers-reduced-motion: reduce){ .bulb i{animation:none} .btn{transition:none} }
+</style>
+</head>
+<body>
+<div class="wrap">
+<header>
+  <div class="bulb" aria-hidden="true"><i></i></div>
+  <h1>ピコーン・クエスト<br>シリーズ</h1>
+  <p class="lead">戦いの中で 技を ひらめく ドット絵RPG。<br>ブラウザで 無料・ダウンロード不要。</p>
+</header>
+
+<main class="games">
+  <article class="game g2" aria-labelledby="g2h">
+    <div class="shot"><img src="assets/pq2.jpg" alt="ピコーン・クエスト2 の 戦闘画面。ゆうしゃと 仲間が 砂漠で 敵の 群れと 戦う"><span class="badge">最新作</span></div>
+    <div class="body">
+      <h2 id="g2h">ピコーン・クエスト2<small>ひらめき バトルRPG</small></h2>
+      <p class="catch">タップで 連撃、つないで ひらめく。</p>
+      <p>敵を 打ち上げて 叩きこみ、ちがう 技を つないで 連携。倒した 魔物を 仲間に して、周回しながら どこまでも 強くなる。</p>
+      <ul class="tags"><li>タップ操作</li><li>連携・打ち上げ</li><li>ひらめき技 57種</li><li>ジョブ 20種</li></ul>
+      <div class="acts">
+        <a class="btn main" href="/pikon-quest2/pikon-quest2.html">▶ あそぶ</a>
+        <a class="btn sub" href="/pikon-quest2/">紹介ページ</a>
+        <a class="btn sub" href="https://plicy.net/GamePlay/240411" target="_blank" rel="noopener">PLiCy</a>
+      </div>
+    </div>
+  </article>
+
+  <article class="game g1" aria-labelledby="g1h">
+    <div class="shot"><img src="assets/pq1.jpg" alt="ピコーン・クエスト の 戦闘画面。技を ひらめいた 瞬間"><span class="badge">第1作</span></div>
+    <div class="body">
+      <h2 id="g1h">ピコーン・クエスト<small>SPARK QUEST</small></h2>
+      <p class="catch">たたかうほど、ひらめく。</p>
+      <p>勇者と なかまは じどうで 進む。あなたが にぎるのは「技」だけ。格上の 敵に 技を ぶつければ、ある日 とつぜん ピコーン！</p>
+      <ul class="tags"><li>オートで 進む</li><li>技だけ 手で</li><li>ハクスラ</li><li>なぞって かくし技</li></ul>
+      <div class="acts">
+        <a class="btn main" href="/pikon-quest/">▶ あそぶ</a>
+        <a class="btn sub" href="/pikon-quest/promo.html">紹介ページ</a>
+        <a class="btn sub" href="https://plicy.net/GamePlay/238840" target="_blank" rel="noopener">PLiCy</a>
+      </div>
+    </div>
+  </article>
+</main>
+
+<section class="pick" aria-labelledby="pk">
+  <h3 id="pk" class="dot">どっちから 遊ぶ？</h3>
+  <ul>
+    <li><b>のんびり 片手で 遊びたい</b> → <b>ピコーン・クエスト</b>。オートで 進むので、ここぞの 技だけ 押せば いい。</li>
+    <li><b>自分で 押して 戦いたい</b> → <b>ピコーン・クエスト2</b>。打ち上げと 連携で、押すほど 気持ちいい。</li>
+    <li>どちらから 遊んでも 楽しめる。セーブは べつべつ。</li>
+  </ul>
+</section>
+
+<footer>
+  <span>作者 u1908inter</span>
+  <span>スマホ・PC 対応 ／ セーブは ブラウザに 自動保存</span>
+</footer>
+</div>
+</body>
+</html>
