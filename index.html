@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>ピコーン・クエスト シリーズ</title>
-<meta name="description" content="戦いの中で 技を ひらめく ドット絵RPG「ピコーン・クエスト」シリーズ。ブラウザで 無料・ダウンロード不要。作者：u1908inter">
+<meta name="description" content="戦いの中で 技を ひらめく ドット絵ゲーム「ピコーン・クエスト」シリーズ（全3作）。ブラウザで 無料・ダウンロード不要。作者：u1908inter">
 <meta name="author" content="u1908inter">
 <meta name="theme-color" content="#f4ecd9">
 <link rel="icon" href="assets/icon2.png">
@@ -13,7 +13,7 @@
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="ピコーン・クエスト シリーズ">
 <meta property="og:title" content="ピコーン・クエスト シリーズ">
-<meta property="og:description" content="戦いの中で 技を ひらめく ドット絵RPG。ブラウザで 無料・ダウンロード不要。">
+<meta property="og:description" content="戦いの中で 技を ひらめく ドット絵ゲーム。ブラウザで 無料・ダウンロード不要。">
 <meta property="og:url" content="https://u1908inter.github.io/">
 <meta property="og:image" content="https://u1908inter.github.io/assets/og.png">
 <meta name="twitter:card" content="summary_large_image">
@@ -73,6 +73,14 @@ h1{font-size:clamp(34px,6vw,56px);line-height:1.1;margin:0}
 .g1 .catch{color:var(--bulb)}
 .g1 p{color:var(--onNight2)}
 .g1 .btn.sub{background:var(--night2);color:var(--onNight)}
+/* 3作目: 深い紫（最新作は 横長で 大きく） */
+.g3{background:#241b33;color:#f3ecdf}
+.g3 .catch{color:#ffd34e}
+.g3 p{color:#c4b8d2}
+.g3 .btn.sub{background:#33284a;color:#f3ecdf}
+.game.feat{grid-column:1/-1;flex-direction:row}
+.game.feat .shot{flex:1.35;aspect-ratio:auto;min-height:100%}
+.game.feat .body{flex:1}
 /* 2作目: 紙色 */
 .g2{background:#fbf5e6;color:#3a2c22}
 .g2 .catch{color:#2f5fb3}
@@ -85,7 +93,7 @@ h1{font-size:clamp(34px,6vw,56px);line-height:1.1;margin:0}
 .pick li{margin:4px 0}
 footer{border-top:2px dashed var(--line);margin-top:30px;padding-block:20px 40px;font-size:13px;color:var(--ink2);display:flex;flex-wrap:wrap;gap:6px 22px;justify-content:space-between}
 
-@media (max-width:760px){ .games{grid-template-columns:minmax(0,1fr)} header{padding-block:30px 18px} }
+@media (max-width:760px){ .games{grid-template-columns:minmax(0,1fr)} .game.feat{flex-direction:column} .game.feat .shot{aspect-ratio:16/9;min-height:0} header{padding-block:30px 18px} }
 @media (prefers-reduced-motion: reduce){ .bulb i{animation:none} .btn{transition:none} }
 </style>
 </head>
@@ -94,12 +102,26 @@ footer{border-top:2px dashed var(--line);margin-top:30px;padding-block:20px 40px
 <header>
   <div class="bulb" aria-hidden="true"><i></i></div>
   <h1>ピコーン・クエスト<br>シリーズ</h1>
-  <p class="lead">戦いの中で 技を ひらめく ドット絵RPG。<br>ブラウザで 無料・ダウンロード不要。</p>
+  <p class="lead">戦いの中で 技を ひらめく ドット絵ゲーム。<br>ブラウザで 無料・ダウンロード不要。</p>
 </header>
 
 <main class="games">
+  <article class="game g3 feat" aria-labelledby="g3h">
+    <div class="shot"><img src="assets/pq3.jpg" alt="ピコーン・クエスト3 の 戦闘画面。砂漠で 敵の 群れを 吹きとばす 場面と、森で ボスが あらわれた 場面"><span class="badge">最新作</span></div>
+    <div class="body">
+      <h2 id="g3h">ピコーン・クエスト3<small>ハクスラ × ヴァンサバ風</small></h2>
+      <p class="catch">1プレイ 約2分。拾って、くらべて、鍛える。</p>
+      <p>攻撃は 自動、操作は 移動だけ。押しよせる 敵を なぎはらい、2分 生きのびれば ボス戦。拾った 装備は 同じ 名前でも 中身が ちがう。いい 1本を 探して 育てる、ハクスラ寄りの ドット絵アクション。</p>
+      <ul class="tags"><li>1プレイ 約2分</li><li>移動だけで 戦う</li><li>装備厳選</li><li>終わらない 深淵</li></ul>
+      <div class="acts">
+        <a class="btn main" href="/pikon-quest3/pikon-quest3.html">▶ あそぶ</a>
+        <a class="btn sub" href="/pikon-quest3/">紹介ページ</a>
+      </div>
+    </div>
+  </article>
+
   <article class="game g2" aria-labelledby="g2h">
-    <div class="shot"><img src="assets/pq2.jpg" alt="ピコーン・クエスト2 の 戦闘画面。ゆうしゃと 仲間が 砂漠で 敵の 群れと 戦う"><span class="badge">最新作</span></div>
+    <div class="shot"><img src="assets/pq2.jpg" alt="ピコーン・クエスト2 の 戦闘画面。ゆうしゃと 仲間が 砂漠で 敵の 群れと 戦う"><span class="badge">第2作</span></div>
     <div class="body">
       <h2 id="g2h">ピコーン・クエスト2<small>ひらめき バトルRPG</small></h2>
       <p class="catch">タップで 連撃、つないで ひらめく。</p>
@@ -130,11 +152,12 @@ footer{border-top:2px dashed var(--line);margin-top:30px;padding-block:20px 40px
 </main>
 
 <section class="pick" aria-labelledby="pk">
-  <h3 id="pk" class="dot">どっちから 遊ぶ？</h3>
+  <h3 id="pk" class="dot">どれから 遊ぶ？</h3>
   <ul>
     <li><b>のんびり 片手で 遊びたい</b> → <b>ピコーン・クエスト</b>。オートで 進むので、ここぞの 技だけ 押せば いい。</li>
     <li><b>自分で 押して 戦いたい</b> → <b>ピコーン・クエスト2</b>。打ち上げと 連携で、押すほど 気持ちいい。</li>
-    <li>どちらから 遊んでも 楽しめる。セーブは べつべつ。</li>
+    <li><b>すきま時間に 少しずつ、装備集めも 楽しみたい</b> → <b>ピコーン・クエスト3</b>。1回 約2分で、移動するだけで 戦える。</li>
+    <li>どれから 遊んでも 楽しめる。セーブは べつべつ。</li>
   </ul>
 </section>
 
