@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <title>ピコーン・クエスト シリーズ</title>
-<meta name="description" content="戦いの中で 技を ひらめく ドット絵ゲーム「ピコーン・クエスト」シリーズ（全3作）。ブラウザで 無料・ダウンロード不要。作者：u1908inter">
+<meta name="description" content="戦いの中で 技を ひらめく ドット絵ゲーム「ピコーン・クエスト」シリーズ（全4作）。ブラウザで 無料・ダウンロード不要。作者：u1908inter">
 <meta name="author" content="u1908inter">
 <meta name="theme-color" content="#f4ecd9">
 <link rel="icon" href="assets/icon2.png">
@@ -73,7 +73,7 @@ h1{font-size:clamp(34px,6vw,56px);line-height:1.1;margin:0}
 .g1 .catch{color:var(--bulb)}
 .g1 p{color:var(--onNight2)}
 .g1 .btn.sub{background:var(--night2);color:var(--onNight)}
-/* 3作目: 深い紫（最新作は 横長で 大きく） */
+/* 3作目: 深い紫 */
 .g3{background:#241b33;color:#f3ecdf}
 .g3 .catch{color:#ffd34e}
 .g3 p{color:#c4b8d2}
@@ -81,6 +81,13 @@ h1{font-size:clamp(34px,6vw,56px);line-height:1.1;margin:0}
 .game.feat{grid-column:1/-1;flex-direction:row}
 .game.feat .shot{flex:1.35;aspect-ratio:auto;min-height:100%}
 .game.feat .body{flex:1}
+/* 4作目: 墨と青（最新作は 横長で 大きく） */
+.g4{background:#15131a;color:#f2ede4}
+.g4 .catch{color:#ffd34e}
+.g4 p{color:#c9c4d0}
+.g4 .btn.sub{background:#2a2730;color:#f2ede4}
+.g4 .shot img{image-rendering:auto}
+.g4.feat .shot img{position:absolute;inset:0}
 /* 2作目: 紙色 */
 .g2{background:#fbf5e6;color:#3a2c22}
 .g2 .catch{color:#2f5fb3}
@@ -106,8 +113,22 @@ footer{border-top:2px dashed var(--line);margin-top:30px;padding-block:20px 40px
 </header>
 
 <main class="games">
-  <article class="game g3 feat" aria-labelledby="g3h">
-    <div class="shot"><img src="assets/pq3.jpg" alt="ピコーン・クエスト3 の 戦闘画面。砂漠で 敵の 群れを 吹きとばす 場面と、森で ボスが あらわれた 場面"><span class="badge">最新作</span></div>
+  <article class="game g4 feat" aria-labelledby="g4h">
+    <div class="shot"><img src="assets/pq4.jpg" alt="ピコーン・クエスト4 の 戦闘画面。森で JUSTを 決める 場面、砂漠で 技を ひらめく 場面、ボスと 戦う 場面"><span class="badge">最新作</span></div>
+    <div class="body">
+      <h2 id="g4h">ピコーン・クエスト4<small>見下ろし ハクスラRPG</small></h2>
+      <p class="catch">ひらめけ。斬れ。吹っ飛ばせ。</p>
+      <p>タイミングよく 攻撃を 決める「JUST」で 敵を 吹っ飛ばし、壁で 跳ね返して まとめて 倒す。技は 戦いの 中で ひらめき、系統を たどって 強くなる。拾った 装備で 自分だけの 組み合わせを 作る ハクスラ。</p>
+      <ul class="tags"><li>JUSTと 回避</li><li>技の 系統図</li><li>ジョブ 12種</li><li>装備 組み上げ</li></ul>
+      <div class="acts">
+        <a class="btn main" href="/pikon-quest4/">▶ あそぶ</a>
+        <a class="btn sub" href="/pikon-quest4/about/">紹介ページ</a>
+      </div>
+    </div>
+  </article>
+
+  <article class="game g3" aria-labelledby="g3h">
+    <div class="shot"><img src="assets/pq3.jpg" alt="ピコーン・クエスト3 の 戦闘画面。砂漠で 敵の 群れを 吹きとばす 場面と、森で ボスが あらわれた 場面"><span class="badge">第3作</span></div>
     <div class="body">
       <h2 id="g3h">ピコーン・クエスト3<small>ハクスラ × ヴァンサバ風</small></h2>
       <p class="catch">1プレイ 約2分。拾って、くらべて、鍛える。</p>
@@ -157,6 +178,7 @@ footer{border-top:2px dashed var(--line);margin-top:30px;padding-block:20px 40px
     <li><b>のんびり 片手で 遊びたい</b> → <b>ピコーン・クエスト</b>。オートで 進むので、ここぞの 技だけ 押せば いい。</li>
     <li><b>自分で 押して 戦いたい</b> → <b>ピコーン・クエスト2</b>。打ち上げと 連携で、押すほど 気持ちいい。</li>
     <li><b>すきま時間に 少しずつ、装備集めも 楽しみたい</b> → <b>ピコーン・クエスト3</b>。1回 約2分で、移動するだけで 戦える。</li>
+    <li><b>腕前と 装備の 組み合わせで じっくり 強くなりたい</b> → <b>ピコーン・クエスト4</b>。JUSTと 回避を 決めて、技と 装備を 組み上げる。</li>
     <li>どれから 遊んでも 楽しめる。セーブは べつべつ。</li>
   </ul>
 </section>
