@@ -94,6 +94,16 @@ h1{font-size:clamp(34px,6vw,56px);line-height:1.1;margin:0}
 .g2 p{color:#6b5a4a}
 .g2 .btn.sub{background:#fffaf0;color:#3a2c22}
 
+.more{border-top:2px dashed var(--line);padding-block:30px 6px;margin-top:20px}
+.more h3{font-size:24px;margin:0 0 14px}
+.gp{background:#ffc92e;color:#1c2747;margin-bottom:18px}
+.gp .shot img{image-rendering:auto}
+.gp .btn.main{background:#fff}
+.gp .shot{background:#1c2747}
+.gp.feat .shot img{position:absolute;inset:0}
+.gp.feat .shot{min-height:0;aspect-ratio:16/9}
+@media (max-width:760px){ .gp.feat .shot{min-height:0} }
+
 .pick{border-top:2px dashed var(--line);padding-block:30px 10px}
 .pick h3{font-size:24px;margin:0 0 10px}
 .pick ul{margin:0;padding-left:1.2em;max-width:44em}
@@ -181,6 +191,20 @@ footer{border-top:2px dashed var(--line);margin-top:30px;padding-block:20px 40px
     <li><b>腕前と 装備の 組み合わせで じっくり 強くなりたい</b> → <b>ピコーン・クエスト4</b>。JUSTと 回避を 決めて、技と 装備を 組み上げる。</li>
     <li>どれから 遊んでも 楽しめる。セーブは べつべつ。</li>
   </ul>
+</section>
+
+<section class="more" aria-labelledby="mr">
+  <h3 id="mr" class="dot">おなじ 作者の ゲーム</h3>
+  <article class="game gp feat" aria-labelledby="gph">
+    <div class="shot"><img src="assets/pittari.jpg" loading="lazy" alt="ピッタリ・クエスト の タイトル画面と、漢字を 合体させる 場面、数字の 剣で 敵を たおす 場面"></div>
+    <div class="body">
+      <h2 id="gph">ピッタリ・クエスト<small>小学生の 学習アクション</small></h2>
+      <p class="catch">数を ピッタリ あわせて、ふっとばせ！</p>
+      <p>算数・漢字・都道府県が そのまま バトルに なる。苦手な 九九や 漢字も わかる。</p>
+      <ul class="tags"><li>1〜6年生</li><li>5ステージ</li><li>成績つき</li></ul>
+      <div class="acts"><a class="btn main" href="/pittari-quest/">▶ あそぶ</a></div>
+    </div>
+  </article>
 </section>
 
 <footer>
